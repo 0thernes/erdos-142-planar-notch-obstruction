@@ -1,0 +1,25 @@
+# All-$\beta$ Planar Notched-Domain Midpoint-Potential Obstruction and Exponential Arbitrary-Deletion Lower Bounds
+
+> Lean 4.37.0-rc1 + Mathlib formalization and AMS-LaTeX paper proving all-beta (1/12, 1/8] planar notched-domain midpoint-potential impossibility and exponential Lebesgue-outer-measure arbitrary-deletion lower bounds.
+
+## Core Documentation
+
+- [README](README.md): Overview, main theorems, quickstart, and usage examples.
+- [AGENTS](AGENTS.md): Canonical instructions, hard rules, and verified commands.
+- [CLAIMS](CLAIMS.md): Claim-to-theorem and falsification ledger.
+- [LIMITATIONS](LIMITATIONS.md): Epistemic, formal, and verification boundaries.
+- [REPLICATION](REPLICATION.md): Clean-clone reproduction protocol.
+- [STATEMENT_FIDELITY](STATEMENT_FIDELITY.md): Fidelity audit between prose definitions and Lean types.
+- [Architecture](docs/architecture.md): Module graph and proof pipeline.
+- [Build Standard](docs/build-standard.md): Build Standard for LLMs v1.2.0.
+
+## Formal & Computational Artifacts
+
+- [PalomarChallenge](PalomarChallenge.lean): Isolated theorem statement surface.
+- [PalomarSolution](PalomarSolution.lean): Disjoint machine-checked proof surface.
+- [NonVacuity](NonVacuity.lean): Concrete parameter instantiations ruling out vacuous hypotheses.
+- [VerifyAxioms](VerifyAxioms.lean): Lean `#print axioms` audit script.
+- [AXIOMS](AXIOMS.txt): Recorded axiom output (`[propext, Classical.choice, Quot.sound]`).
+- [Verifier](scripts/verify_suite2.py): Independent exact-arithmetic verifier and negative-control runner.
+- [White Paper Source](paper/Donahue_2026_planar_notch_obstruction.tex): AMS-LaTeX manuscript source.
+- [Checksums](SHA256SUMS.txt): SHA-256 digest manifest.
