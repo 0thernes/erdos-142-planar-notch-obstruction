@@ -13,6 +13,10 @@ authors:
     email: "0_0@0thernes.art"
 repository-code: "https://github.com/0thernes/erdos-142-planar-notch-obstruction"
 url: "https://github.com/0thernes/erdos-142-planar-notch-obstruction"
+identifiers:
+  - type: swh
+    value: "swh:1:snp:dac7824be476c5582d1dbaa4040cd7d7050c3c52"
+    description: "Software Heritage snapshot of erdos-142-planar-notch-obstruction (Save Code Now request 2764072, accepted/succeeded/full)"
 keywords:
   - "Erdos Problem 142"
   - "three-term arithmetic progressions"

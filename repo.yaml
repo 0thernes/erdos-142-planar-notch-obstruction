@@ -35,7 +35,7 @@ items:
   A08: {status: done, note: "VERSION, CITATION.cff, CHANGELOG.md checked by tasks.py audit"}
   A09: {status: done, note: "tasks.py test and tasks.py reproduce exit 0"}
   A10: {status: done, note: "Informational .github/workflows/ci.yml on push to main"}
-  A11: {status: partial, note: "Live on GitHub inside erdos-142-atlas, erdos-142-frontier-dossier, and 0thernes-research-archive; published live at https://github.com/0thernes/erdos-142-planar-notch-obstruction"}
+  A11: {status: done, note: "Published GitHub release v1.0.0 with attached white paper PDF and SHA256SUMS.txt"}
   A12: {status: done, note: ".gitignore excludes .lake and transient build outputs"}
   A13: {status: done, note: ".gitattributes and .editorconfig enforce LF"}
   A14: {status: done, note: "CONTRIBUTING.md documents direct-to-main workflow"}
@@ -43,7 +43,7 @@ items:
   A16: {status: done, note: "SECURITY.md with supported version and private contact"}
   A17: {status: done, note: "SUPPORT.md with verified links"}
   A18: {status: n/a, note: "Live on GitHub inside erdos-142-atlas, erdos-142-frontier-dossier, and 0thernes-research-archive; published live at https://github.com/0thernes/erdos-142-planar-notch-obstruction"}
-  A19: {status: partial, note: "Live on GitHub inside erdos-142-atlas, erdos-142-frontier-dossier, and 0thernes-research-archive; published live at https://github.com/0thernes/erdos-142-planar-notch-obstruction"}
+  A19: {status: done, note: "About description and 6 topics live on GitHub (erdos-problem-142, additive-combinatorics, lean4, mathlib, formal-verification, midpoint-potential)"}
   A20: {status: done, note: "docs/architecture.md with Mermaid diagram and docs/build-standard.md"}
   A21: {status: n/a, note: "Small focused proof repository; design choices documented in docs/architecture.md and STATEMENT_FIDELITY.md"}
   A22: {status: done, note: "CITATION.cff version 1.0.0"}
@@ -59,7 +59,7 @@ items:
   A32: {status: done, note: "AGENTS.md canonical (<32 KiB), CLAUDE.md, GEMINI.md, .cursor/rules/build-standard.mdc, llms.txt, generated llms-full.txt"}
   A33: {status: done, note: "No runtime env vars required; prerequisites pinned in lean-toolchain and REPLICATION.md"}
   A34: {status: n/a, note: "Not a service or long-running job"}
-  A35: {status: done, note: "Mirrored in erdos-142-atlas, erdos-142-frontier-dossier, and 0thernes-research-archive (archived on Software Heritage)"}
+  A35: {status: done, note: "Dedicated Software Heritage snapshot swh:1:snp:dac7824be476c5582d1dbaa4040cd7d7050c3c52 (request 2764072, accepted/succeeded/full) plus mirrors in atlas, dossier, and archive"}
   A36: {status: n/a, note: "Not a deployed service"}
   A37: {status: n/a, note: "No speed or latency claims"}
   A38: {status: done, note: "No UI; English-only mathematical prose stated in LIMITATIONS.md"}

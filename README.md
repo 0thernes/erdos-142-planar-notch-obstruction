@@ -70,4 +70,4 @@ See [LIMITATIONS.md](LIMITATIONS.md) for the full epistemic, formalization, and 
 
 ## Citation & Integrity
 
-Cite via [CITATION.cff](CITATION.cff). All tracked files are checksummed in [SHA256SUMS.txt](SHA256SUMS.txt) (`python3 tasks.py checksums`).
+Cite via [CITATION.cff](CITATION.cff) · [GitHub Release `v1.0.0`](https://github.com/0thernes/erdos-142-planar-notch-obstruction/releases/tag/v1.0.0) · Software Heritage `swh:1:snp:dac7824be476c5582d1dbaa4040cd7d7050c3c52` (request `2764072`). All tracked files are checksummed in [SHA256SUMS.txt](SHA256SUMS.txt) (`python3 tasks.py checksums`).
