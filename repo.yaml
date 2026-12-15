@@ -107,7 +107,7 @@ items:
   B35: {status: done, note: "Static audit in tasks.py audit checks R4, identity hygiene, and digests"}
   B36: {status: n/a, note: "Static formal proof repo with no untrusted inputs, secrets, or network I/O"}
   B37: {status: done, note: "SHA256SUMS.txt verified by tasks.py checksums"}
-  B38: {status: partial, note: "Archived in 0thernes-research-archive with DigiCert RFC 3161 TSA; standalone GitHub attestation pending repo publish"}
+  B38: {status: partial, note: "Archived in 0thernes-research-archive with DigiCert RFC 3161 TSA; standalone GitHub release v1.0.0 and SWHID swh:1:snp:dac7824be476c5582d1dbaa4040cd7d7050c3c52 live"}
   B39: {status: done, note: "All artifacts and PDFs hashed in SHA256SUMS.txt"}
   B40: {status: done, note: "AXIOMS.txt, STATEMENT_FIDELITY.md, and verifier transcripts recorded"}
   B41: {status: done, note: "LIMITATIONS.md states scope, AI assistance, and open status of Erdos #142"}
