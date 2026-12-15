@@ -11,7 +11,8 @@ authors:
     orcid: "https://orcid.org/0009-0006-8168-9648"
     affiliation: "Independent Researcher, Spokane, Washington"
     email: "0_0@0thernes.art"
-url: "https://0thernes.art"
+repository-code: "https://github.com/0thernes/erdos-142-planar-notch-obstruction"
+url: "https://github.com/0thernes/erdos-142-planar-notch-obstruction"
 keywords:
   - "Erdos Problem 142"
   - "three-term arithmetic progressions"

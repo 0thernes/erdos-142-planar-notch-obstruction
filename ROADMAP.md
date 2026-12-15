@@ -6,7 +6,7 @@ Updated: 2026-12-15 (`v1.0.0`).
 - Maintain `v1.0.0` Build Standard v1.2.0 and Palomar package readiness (`lake build`, `leanchecker`, `VerifyAxioms.lean`, `scripts/verify_suite2.py --check-lean`).
 
 ## Next
-- Publish standalone GitHub repository `0thernes/erdos-142-planar-notch-obstruction` once interactive `gh auth login` is renewed, mint a dedicated Software Heritage SWHID, and submit to the Palomar Registry.
+- Standalone public repository live at `https://github.com/0thernes/erdos-142-planar-notch-obstruction`; mint dedicated Software Heritage SWHID and submit to the Palomar Registry.
 - Migrate pinned `v4.37.0-rc1` to final Lean `v4.37.0` + matching Mathlib release tag once published upstream.
 
 ## Later

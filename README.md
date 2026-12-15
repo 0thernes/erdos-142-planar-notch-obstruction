@@ -1,5 +1,7 @@
 # All-$\beta$ Planar Notched-Domain Midpoint-Potential Obstruction and Exponential Arbitrary-Deletion Lower Bounds
 
+[![CI](https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions/workflows/ci.yml/badge.svg)](https://github.com/0thernes/erdos-142-planar-notch-obstruction/actions/workflows/ci.yml)
+
 Lean 4.37.0-rc1 + Mathlib formalization and AMS-LaTeX paper proving all-beta (1/12, 1/8] planar notched-domain midpoint-potential impossibility and exponential Lebesgue-outer-measure arbitrary-deletion lower bounds.
 
 **Active** · Version `1.0.0` · 15 December 2026 · **Unrefereed** · **Erdős Problem #142 remains OPEN**
