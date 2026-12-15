@@ -1,5 +1,6 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Palomar Challenge Surface: All-β ∈ (1/12, 1/8] Planar Notched-Domain Midpoint-Potential
@@ -11,6 +12,8 @@ zero `native_decide`, and zero custom axioms in `PalomarSolution.lean`.
 -/
 
 namespace PlanarNotch.Palomar
+
+@[expose] public section
 
 open MeasureTheory
 
@@ -135,4 +138,5 @@ theorem all_beta_arbitrary_measurable_deletion_exponential
     ((2 : ℝ) ^ chainLen β ((2 : ℝ) ^ (-(L0 : ℤ))) - 1) / 36 ≤ K := by
   sorry
 
+end
 end PlanarNotch.Palomar

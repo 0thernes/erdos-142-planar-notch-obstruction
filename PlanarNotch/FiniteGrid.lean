@@ -1,6 +1,7 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
-import PlanarNotch.UniformGap
-import PlanarNotch.MeasureBridge
+public import PlanarNotch.UniformGap
+public import PlanarNotch.MeasureBridge
 
 /-!
 # Theorems 3 & 4: All-β ∈ (1/12, 1/8] Finite Dyadic Grid Obstruction & Arbitrary-Deletion
@@ -12,6 +13,8 @@ real `β ∈ (1/12, 1/8]` and EVERY integer scale `L0` with `η ≤ (12β - 1) /
 -/
 
 namespace PlanarNotch.FiniteGrid
+
+@[expose] public section
 
 open PlanarNotch.Palomar
 open PlanarNotch.Core
@@ -1151,6 +1154,7 @@ theorem all_beta_arbitrary_measurable_deletion_exponential_proof
     hR hDisj (hVol.symm ▸ hDel)
   exact hBlow S hS hSurv f K hLaw hOsc
 
+end
 end
 
 end PlanarNotch.FiniteGrid

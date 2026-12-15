@@ -1,5 +1,6 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
-import PlanarNotch.Core
+public import PlanarNotch.Core
 
 /-!
 # Theorems 1 & 2: All-β ∈ (1/12, 1/8] Uniform Gap / Reduced-Notch Exponential Lower Bound
@@ -12,6 +13,8 @@ anchor window `[a_lo(β), a_hi(β)] = [(9/10) M(β), (19/20) M(β)]` where `M(β
 -/
 
 namespace PlanarNotch.UniformGap
+
+@[expose] public section
 
 open PlanarNotch.Palomar
 open PlanarNotch.Core
@@ -566,6 +569,7 @@ theorem all_beta_full_domain_impossibility_proof
   have hK_lt : 36 * K + 2 < (N0 : ℝ) := lt_of_le_of_lt (le_max_left _ _) hN0
   linarith
 
+end
 end
 
 end PlanarNotch.UniformGap

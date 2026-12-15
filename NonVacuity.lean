@@ -1,5 +1,6 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
-import PalomarSolution
+public import PalomarSolution
 
 /-!
 # Non-Vacuity Witnesses for `erdos-142-planar-notch-obstruction`
@@ -10,6 +11,8 @@ and every hypothesis bundle of Theorems 1–4 is inhabited).
 -/
 
 namespace PlanarNotch.NonVacuity
+
+@[expose] public section
 
 open PlanarNotch.Palomar MeasureTheory
 
@@ -48,4 +51,5 @@ theorem chainLen_beta_1_8_L14_ge_10 :
   apply Nat.le_floor
   norm_num
 
+end
 end PlanarNotch.NonVacuity

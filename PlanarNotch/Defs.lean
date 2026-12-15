@@ -1,5 +1,6 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Shared Core Definitions for `erdos-142-planar-notch-obstruction`
@@ -14,6 +15,8 @@ and the translation triangle `TransTri η`.
 -/
 
 namespace PlanarNotch.Palomar
+
+@[expose] public section
 
 open MeasureTheory
 
@@ -71,4 +74,5 @@ def TransTri (η : ℝ) : Set Pt :=
 noncomputable def chainLen (β η : ℝ) : ℕ :=
   Nat.floor ((12 * β - 1) / (800 * η))
 
+end
 end PlanarNotch.Palomar

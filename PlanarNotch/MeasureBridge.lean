@@ -1,5 +1,6 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
-import PlanarNotch.Defs
+public import PlanarNotch.Defs
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import Mathlib.MeasureTheory.Group.Prod
@@ -20,6 +21,8 @@ Proves:
 -/
 
 namespace PlanarNotch.MeasureBridge
+
+@[expose] public section
 
 open PlanarNotch.Palomar MeasureTheory Set
 
@@ -141,4 +144,5 @@ theorem disjoint_translate_exists (F : Finset Pt) (U R S : Set Pt)
       _ = volume B := by simp
   exact not_lt_of_ge hsum_le hDel
 
+end
 end PlanarNotch.MeasureBridge

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -122,12 +123,13 @@ def cmd_audit() -> None:
 
     # 4. Playbook v1.3 legal hygiene: no unformed entity assertion
     banned_entity = "0thernes" + " LLC"
-    for p in ROOT.rglob("*"):
-        if not p.is_file() or ".git" in p.parts or ".lake" in p.parts:
-            continue
-        if p.suffix.lower() in (".md", ".tex", ".lean", ".py", ".yaml", ".yml", ".json", ".cff", ".txt"):
-            txt = p.read_text(encoding="utf-8", errors="ignore")
-            assert banned_entity not in txt, f"Unformed entity found in {p.relative_to(ROOT)}"
+    for dirpath, dirnames, filenames in os.walk(ROOT):
+        dirnames[:] = [d for d in dirnames if d not in (".git", ".lake", ".venv", "__pycache__")]
+        for fn in filenames:
+            p = Path(dirpath) / fn
+            if p.suffix.lower() in (".md", ".tex", ".lean", ".py", ".yaml", ".yml", ".json", ".cff", ".txt"):
+                txt = p.read_text(encoding="utf-8", errors="ignore")
+                assert banned_entity not in txt, f"Unformed entity found in {p.relative_to(ROOT)}"
 
     # 5. repo.yaml schema validation (when pyyaml & jsonschema installed)
     try:

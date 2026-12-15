@@ -1,6 +1,7 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
-import PlanarNotch.UniformGap
-import PlanarNotch.FiniteGrid
+public import PlanarNotch.UniformGap
+public import PlanarNotch.FiniteGrid
 
 /-!
 # Palomar Solution Surface for `erdos-142-planar-notch-obstruction`
@@ -12,6 +13,8 @@ Zero `sorry`, zero `admit`, zero `native_decide`, zero custom axioms
 -/
 
 namespace PlanarNotch.Palomar
+
+@[expose] public section
 
 open MeasureTheory
 open PlanarNotch.UniformGap
@@ -62,4 +65,5 @@ theorem all_beta_arbitrary_measurable_deletion_exponential
     ((2 : ℝ) ^ chainLen β ((2 : ℝ) ^ (-(L0 : ℤ))) - 1) / 36 ≤ K :=
   all_beta_arbitrary_measurable_deletion_exponential_proof β L0 S f K hβ_lo hβ_hi hη_le hS hDel hLaw hOsc
 
+end
 end PlanarNotch.Palomar

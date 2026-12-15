@@ -1,12 +1,13 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
-import PlanarNotch.Defs
+public import PlanarNotch.Defs
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Finset.Max
 
 noncomputable section
 
@@ -29,6 +30,8 @@ Proves:
 -/
 
 namespace PlanarNotch.Core
+
+@[expose] public section
 
 open PlanarNotch.Palomar
 
@@ -590,4 +593,5 @@ theorem binWalk_le {S : Set Pt} {f : Pt → ℝ} (hLaw : MidpointLaw S f)
       · simp [addPt, binWalkPt, midPt]; ring
   exact hgo d le_rfl
 
+end
 end PlanarNotch.Core

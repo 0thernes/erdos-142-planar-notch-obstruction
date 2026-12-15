@@ -1,5 +1,6 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
-import PlanarNotch.Core
-import PlanarNotch.UniformGap
-import PlanarNotch.MeasureBridge
-import PlanarNotch.FiniteGrid
+public import PlanarNotch.Core
+public import PlanarNotch.UniformGap
+public import PlanarNotch.MeasureBridge
+public import PlanarNotch.FiniteGrid
